@@ -87,7 +87,6 @@ int wow_Login(PCSTR server_ip, enum eWowVersion ver,char* username,char* passwor
 
 
     SocketWrap_CloseSocket(&sw_auth);
-    //jkjkj
 
     free(packetBuffer);
     SocketWrap_Free();
