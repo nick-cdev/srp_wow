@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="srp_wow.vcxproj" Id="785d6ce8-91fd-42cd-a85e-1954489ea49e" />
+</Solution>
